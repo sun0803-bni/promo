@@ -3,7 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>박도울 매달 프로모션</title>
-<meta name="description" content="박도울 카마스터 · 이달 프로모션 강화차량과 견적">
+<meta name="description" content="박도울 카마스터 · 실제 견적 예시과 견적">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
@@ -140,15 +140,53 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .sf-links button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:8px 10px;border-radius:12px;border:1px solid #c9d6ea;background:#e8eef8;color:var(--navy);font:700 14.5px/1.3 var(--f-body);cursor:pointer}
 .sf-links small{font-weight:500;font-size:11.5px;color:var(--muted)}
 .sf-note{font-size:12px;color:var(--muted);line-height:1.6}
+
+/* 1월 판매조건 */
+.jan{display:flex;flex-direction:column;gap:12px;scroll-margin-top:16px}
+.jan h2{font-size:22px;font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.jan h2 small{display:block;font-size:13px;font-weight:600;color:var(--accent);margin-top:4px;letter-spacing:0}
+.jan-top{display:flex;flex-direction:column;gap:8px}
+.jan-top p{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border-radius:12px;background:var(--navy);color:#fff}
+.jan-top b{font-size:18px}
+.jan-top span{font-size:13.5px;color:#c9d6ea}
+.jan-top em{font-style:normal;font-weight:700;color:#ffd27a;font-size:16px}
+.jan-list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--paper);overflow:hidden}
+.jan-list li{display:flex;gap:12px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.jan-list li:first-child{border-top:0}
+.jan-list .n{flex:0 0 78px;font-weight:700;font-size:15px}
+.jan-list .v{display:flex;flex-direction:column}
+.jan-list .v b{font-size:16.5px;color:var(--navy)}
+.jan-list .v small{font-size:12.5px;color:var(--muted)}
+.jan-ask{display:flex;flex-direction:column;gap:8px;padding:14px 16px;border-radius:14px;background:#fff4ec;border:1.5px dashed var(--accent);font-size:13.5px;line-height:1.6}
+.jan-ask .t{font-weight:700;font-size:15.5px;color:var(--accent)}
+.jan-ask a{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none}
+.jan-ask .k{background:var(--kakao);color:var(--kakao-ink)}
+.jan-ask .c{background:var(--accent);color:#fff}
 </style>
 </head><body>
 <div class="wrap">
   <header class="hero pad">
-    <p class="eyebrow">현대자동차 · 제네시스 카마스터</p>
-    <h1>안녕하세요,<br>카마스터 <em>박도울</em>입니다</h1>
-    <p class="lead">내게 맞는 차, 편안하게 함께 찾아요. 대구·경북 출고 기준 실제 견적과 이달 프로모션을 매달 이 페이지에 정리해 드립니다.</p>
+    <p class="eyebrow">2027 정미년 · 현대자동차 · 제네시스 카마스터</p>
+    <h1>새해 복 많이 받으세요<br>카마스터 <em>박도울</em>입니다</h1>
+    <p class="lead">지난 한 해 보내주신 관심과 믿음에 진심으로 감사드립니다. 2027년에도 내게 맞는 차, 편안하게 함께 찾아드릴게요. 새해 첫 달 판매조건부터 이 페이지에 정리했습니다.</p>
     <p class="save">저장해두시고 관심차량 매달 프로모션, 견적 편하게 열어보세요 <span class="upd">업데이트</span></p>
   </header>
+
+  <div class="pad"><section class="jan" id="jan">
+    <p class="eyebrow">2027년 1월 · 신년맞이 특별 기획전</p>
+    <h2>1월 판매조건<small>내연기관 차종별 생산월 조건 확대</small></h2>
+    <div class="jan-top">
+      <p><b>그랜저 1% 저금리</b><span>60개월 · 선수율 1% 기준 이자 약 <em>760만원</em> 절감</span></p>
+      <p><b>포터 1% 저금리</b><span>60개월 · 선수율 1% 기준 이자 약 <em>300만원</em> 절감</span></p>
+    </div>
+    <ul class="jan-list"><li><span class="n">아반떼</span><span class="v"><b>최대 250만원</b><small>퍼스트 무브 플랜 적용 시 월 10만원대</small></span></li><li><span class="n">그랜저</span><span class="v"><b>최대 350만원 할인</b><small>또는 그랜저 1% 저금리 중 선택</small></span></li><li><span class="n">싼타페</span><span class="v"><b>최대 250만원</b><small>생산월 조건 포함</small></span></li><li><span class="n">팰리세이드</span><span class="v"><b>최대 550만원</b><small>런칭모델 생산월 조건 포함</small></span></li><li><span class="n">포터</span><span class="v"><b>최대 250만원</b><small>또는 포터 1% 저금리 중 선택</small></span></li><li><span class="n">G80</span><span class="v"><b>최대 200만원 + 5%</b><small>리미티드 오퍼 적용 시 월 납입금 20만원대</small></span></li><li><span class="n">GV70</span><span class="v"><b>최대 200만원 + 3%</b><small>생산월 조건 포함</small></span></li></ul>
+    <div class="jan-ask">
+      <p class="t">상담으로 안내드려요</p>
+      <p>전기차(아이오닉 · 코나 EV · 넥쏘 · 제네시스 EV)의 1월 조건은 추가 공지 예정입니다. 생산월별 금액, 저금리 세부 조건, 타던 차 트레이드인 등 상세 프로모션은 차량·조건에 따라 달라 상담 시 정확히 안내해 드립니다.</p>
+      <a href="https://open.kakao.com/o/skMlD5mc" target="_blank" rel="noopener" class="k">오픈톡으로 1월 조건 문의하기</a>
+      <a href="https://naver.me/GUT9GSSk" target="_blank" rel="noopener" class="c">상담신청하기</a>
+    </div>
+  </section></div>
 
   <div class="pad"><section class="sf" id="santafe">
     <p class="eyebrow">NEW · 더 뉴 싼타페</p>
@@ -193,12 +231,12 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 
   <section class="promo" id="promo">
     <div class="pad" style="display:flex;flex-direction:column;gap:6px">
-      <p class="eyebrow">2026년 12월</p>
-      <h2>이달 프로모션 강화차량<span>선착순·재고물량</span></h2>
-      <p class="lead">옆으로 넘겨 보시고, 차량을 누르면 실제 견적서가 열립니다.</p>
+      <p class="eyebrow">12월 견적 기준 · 1월 금액은 상담 시 재견적</p>
+      <h2>실제 견적 예시<span>12월 견적</span></h2>
+      <p class="lead">옆으로 넘겨 보시고, 차량을 누르면 실제 견적서가 열립니다. 1월 조건 적용 금액은 상담 시 다시 뽑아 드려요.</p>
       <div class="hl">
-      <p class="hl-a"><b>12월 무이자</b><span>포터 · 그랜저 · 싼타페 <em>60개월 무이자</em></span></p>
-      <button type="button" class="hl-b" data-open="g80" data-title="G80 부담다운 유예할부 견적"><b>G80</b><span>월 <em>29만원대</em>로 타는 G80 <small>부담다운 유예할부 · 견적 보기 ›</small></span></button>
+      <p class="hl-a"><b>1월 저금리</b><span>그랜저 · 포터 <em>1% 저금리</em> <small style="color:inherit;opacity:.85">60개월 · 상세 조건은 상담 시 안내</small></span></p>
+      <button type="button" class="hl-b" data-open="g80" data-title="G80 유예할부 견적 (12월 견적)"><b>G80</b><span>월 <em>29만원대</em>로 타는 G80 <small>리미티드 오퍼 유예할부 금리 3.7% · 12월 견적 보기 ›</small></span></button>
     </div>
     </div>
     <div class="cars" id="cars">
@@ -286,8 +324,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
       <a href="https://open.kakao.com/o/skMlD5mc" target="_blank" rel="noopener" class="k wide">오픈톡 입장하기 <span class="click">클릭</span></a>
       <a href="https://naver.me/GUT9GSSk" target="_blank" rel="noopener" class="c">상담신청하기</a>
       <a href="https://litt.ly/creator33" target="_blank" rel="noopener">명함 보기</a>
-      <a href="https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit" target="_blank" rel="noopener" class="m">12월 구매혜택<small>현대자동차 이달의 혜택</small></a>
-      <a href="https://www.hyundai.com/kr/ko/e/vehicles/estimation" target="_blank" rel="noopener" class="m">12월 견적내기<small>현대자동차 공식 견적</small></a>
+      <a href="https://www.hyundai.com/kr/ko/e/vehicles/monthly-benefit" target="_blank" rel="noopener" class="m">1월 구매혜택<small>현대자동차 이달의 혜택</small></a>
+      <a href="https://www.hyundai.com/kr/ko/e/vehicles/estimation" target="_blank" rel="noopener" class="m">1월 견적내기<small>현대자동차 공식 견적</small></a>
       <a href="https://www.genesis.com/kr/ko/shop/build/gv90" target="_blank" rel="noopener" class="wide">GV90 구경하기<small>제네시스 공식 홈페이지</small></a>
     </div></div>
 
@@ -309,7 +347,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
     <a class="btn solid" href="https://naver.me/GUT9GSSk" target="_blank" rel="noopener">상담신청하기</a>
   </section>
 
-  <p class="note">G80·그랜저·팰리세이드는 2026년 12월 1일 견적, 아반떼는 11월 견적 기준이며 대구광역시(칠곡) 탁송, 등록비는 대구 기준입니다. 이달 강화차량은 선착순·재고 물량 조건이라 조기 마감되거나 색상·사양이 바뀔 수 있습니다. G80은 부담 다운 모빌리티 유예할부(금리 3.7%, 59개월 납입 후 60개월차 유예금 일시 상환), 아반떼는 아반떼 퍼스트 무브 모빌리티 유예할부(금리 2.8%, 36개월) 조건입니다. 포터·그랜저·싼타페 60개월 무이자는 선수율 등 할부 조건이 있으니 상담 시 확인해 주세요. 최종 금액은 출고 시점의 할인, 세제 혜택, 금융 조건에 따라 달라질 수 있습니다.</p>
+  <p class="note">1월 판매조건은 2027년 1월 현대자동차·제네시스 판매조건을 요약한 것으로, '최대' 금액은 생산월·재고 조건 등을 합친 값이라 차량, 사양, 계약·출고 시점에 따라 달라집니다. 할인과 저금리는 함께 받을 수 없는 경우가 있고, 전기차 조건과 세부 조건은 상담 시 안내해 드립니다. 실제 견적 예시는 2026년 12월 견적(아반떼는 11월 견적) 기준이라 1월 조건을 적용하면 금액이 달라지며, 대구광역시(칠곡) 탁송, 등록비는 대구 기준입니다. G80은 유예할부(금리 3.7%, 59개월 납입 후 60개월차 유예금 일시 상환), 아반떼는 아반떼 퍼스트 무브 유예할부(금리 2.8%, 36개월) 조건입니다. 최종 금액은 출고 시점의 할인, 세제 혜택, 금융 조건에 따라 달라질 수 있습니다.</p>
   </div>
 </div>
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lbTitle">
